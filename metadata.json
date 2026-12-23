@@ -1,0 +1,6 @@
+{
+  "name": "ABRAZ ISP Manager",
+  "description": "نظام الأبرز المتكامل لإدارة مشتركي الإنترنت والأبراج والباقات والفوترة والوصولات والتكامل مع SAS Radius v4.60.0",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
